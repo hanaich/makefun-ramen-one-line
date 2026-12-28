@@ -4,11 +4,11 @@
 [![rank](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636/hanaich/makefun-ramen-one-line/rank.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636/leaderboard)
 [![reward](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636/hanaich/makefun-ramen-one-line/reward.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636/leaderboard)
 
-A single sentence, 197 characters, that is a complete ramen recipe you can
-cook tonight: the broth is built by tempering an egg-yolk, Kewpie-mayo and
-miso emulsion with hot chicken stock — tonkotsu-style silk without the
-12-hour boil — then fresh ramen boiled 90s, crowned with a 6½-minute egg,
-scallions and corn.
+A single sentence, 198 characters, that is a complete ramen recipe you can
+cook tonight: scald the bowl, whisk a yolk/Kewpie/miso emulsion with garlic
+and measured chili crisp, temper it with hot chicken stock until it turns
+tonkotsu-opaque — tonkotsu body without the 12-hour boil — then 120g ramen
+boiled 90s, crowned with a 6½-min egg, scallions and nori.
 
 ## Run
 

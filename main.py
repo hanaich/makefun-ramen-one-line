@@ -1,18 +1,20 @@
-"""One-line ramen recipe entry.
+"""One-line ramen recipe entry (v2 resubmit line).
 
-Writes a single sentence (<=200 characters) to /output/entry.txt,
-falling back to ./output/entry.txt when /output is not writable.
+Writes a single sentence (198 of <=200 characters) to /output/entry.txt,
+falling back to ./output/entry.txt when /output is not writable. The line
+is a complete cook-tonight recipe: scalded-bowl yolk/Kewpie/miso emulsion
+tempered tonkotsu-opaque, measured tare, timed noodles, named toppings.
 """
 
 import os
 
-# Polished from the 202-char draft to 197 chars: "hot" stock (tempering
-# implies gradual addition), "fresh" names the noodle, "90s" keeps the
-# exact timing, "crown" gives the toppings a memorable finish.
+# v2 (198 chars), sharpened over v1's 197: scalded bowl (not just "hot"),
+# chili crisp measured at 1 tsp, noodle weight named (120g), the emulsion's
+# payoff made visual ("tonkotsu-opaque"), nori in place of generic corn.
 ENTRY = (
-    "Whisk egg yolk, 1 tbsp Kewpie mayo, 2 tbsp miso, garlic and chili crisp "
-    "in a hot bowl, temper with 500ml hot chicken stock, add fresh ramen "
-    "boiled 90s, crown with 6½-minute egg, scallions and corn."
+    "Scald bowl, whisk yolk, 1 tbsp Kewpie, 2 tbsp miso, garlic, 1 tsp chili "
+    "crisp, temper with 500ml hot chicken stock till tonkotsu-opaque, add "
+    "120g ramen boiled 90s, crown 6½-min egg, scallions, nori."
 )
 
 
